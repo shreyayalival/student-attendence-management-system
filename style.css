@@ -1,0 +1,295 @@
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fb;
+    color: #252641;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #777;
+}
+
+.logo {
+    background: #6652d9;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Dashboard */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+    color: #777;
+    font-size: 14px;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #6652d9;
+    margin-top: 12px;
+}
+
+/* Panels */
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.panel h2 {
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+/* Form */
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: 2px solid #6652d9;
+    border-color: transparent;
+}
+
+.add-btn {
+    background: #6652d9;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.add-btn:hover {
+    background: #4d3bb8;
+}
+
+/* Attendance heading */
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.date-control {
+    min-width: 190px;
+}
+
+.date-control label {
+    font-size: 13px;
+}
+
+.search-input {
+    margin-bottom: 20px;
+}
+
+/* Tables */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #f5f4fc;
+    color: #444;
+    font-size: 14px;
+}
+
+td {
+    font-size: 14px;
+}
+
+/* Attendance status */
+
+.status {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.present {
+    background: #d9f8e4;
+    color: #168344;
+}
+
+.absent {
+    background: #ffe0e0;
+    color: #d32f2f;
+}
+
+.not-marked {
+    background: #eeeeee;
+    color: #555;
+}
+
+/* Buttons */
+
+.action-btn {
+    padding: 8px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+}
+
+.present-btn {
+    background: #d9f8e4;
+    color: #168344;
+}
+
+.absent-btn {
+    background: #ffe0e0;
+    color: #d32f2f;
+}
+
+.delete-btn {
+    background: #eeeeee;
+    color: #444;
+}
+
+/* Empty message */
+
+.empty-message {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #888;
+    padding: 15px;
+    line-height: 1.8;
+}
+
+/* Responsive design */
+
+@media (max-width: 800px) {
+
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .container {
+        padding: 18px 12px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .stat-card p {
+        font-size: 23px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .date-control {
+        width: 100%;
+    }
+
+}

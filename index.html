@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>Student Attendance System</h1>
+                <p>Manage student attendance easily</p>
+            </div>
+            <div class="logo">SA</div>
+        </header>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Present Today</h3>
+                <p id="presentCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Absent Today</h3>
+                <p id="absentCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Attendance Rate</h3>
+                <p id="attendanceRate">0%</p>
+            </div>
+
+        </section>
+
+        <!-- Add Student -->
+        <section class="panel">
+
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Enter student name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="rollNumber">Roll Number</label>
+                    <input
+                        type="text"
+                        id="rollNumber"
+                        placeholder="Enter roll number"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="add-btn">
+                    + Add Student
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Attendance Section -->
+        <section class="panel">
+
+            <div class="section-header">
+                <h2>Mark Attendance</h2>
+
+                <div class="date-control">
+                    <label for="attendanceDate">Select Date</label>
+                    <input type="date" id="attendanceDate">
+                </div>
+            </div>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search by student name or roll number..."
+                class="search-input"
+            >
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Student Name</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message">
+                No students added yet.
+            </p>
+
+        </section>
+
+        <!-- Attendance Report -->
+        <section class="panel">
+
+            <h2>Attendance Report</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Student Name</th>
+                            <th>Present</th>
+                            <th>Absent</th>
+                            <th>Percentage</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="reportTable">
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Student Attendance Management System</p>
+            <p>Mini Project | HTML CSS JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
